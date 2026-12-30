@@ -41,9 +41,9 @@ surface_dim = "#323733"
 # what an agent gets when herdr cannot tell what state it is in, which is the
 # right colour for "no claim being made".
 text        = "#d3dad5"
-subtext0    = "#868b87"
-overlay1    = "#868b87"
-overlay0    = "#707471"
+subtext0    = "#9ca19d"
+overlay1    = "#9ca19d"
+overlay0    = "#838784"
 
 # --- accent -----------------------------------------------------------------
 #
@@ -64,17 +64,17 @@ accent      = "#f2984a"
 #
 # That last pair is a distinction herdr draws and most themes flatten. Keeping
 # it costs one role and turns "done" into "done, still needs your attention".
-red         = "#ea5d5d"
+red         = "#ea7774"
 yellow      = "#f5c66b"
 teal        = "#60bfb8"
 green       = "#79d488"
 
 # The toast that says a run finished — information, after the fact, about
 # something that already went well.
-blue        = "#6e92de"
+blue        = "#789dea"
 
 # Branch names and the special labels beside them.
-mauve       = "#b094e2"
+mauve       = "#b99eea"
 
 # Set for completeness rather than for effect. herdr defines `peach` in every
 # built-in theme and accepts an override for it, but nothing in the interface
